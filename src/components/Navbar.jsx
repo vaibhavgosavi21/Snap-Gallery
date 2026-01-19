@@ -42,7 +42,7 @@ const Navbar = () => {
                         <div className="bg-primary text-primary-foreground p-2 rounded-xl group-hover:scale-110 transition-transform duration-300">
                             <Camera size={24} strokeWidth={1.5} />
                         </div>
-                        <span className="font-display font-bold text-2xl tracking-tight text-foreground">Lumina</span>
+                        <span className="font-display font-bold text-2xl tracking-tight text-foreground">SnapGallery</span>
                     </Link>
 
                     {/* Desktop Nav */}

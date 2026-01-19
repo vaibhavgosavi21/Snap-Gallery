@@ -176,7 +176,7 @@ const Home = () => {
                 <div className="relative max-w-4xl mx-auto px-4 text-center space-y-8">
                     <h2 className="text-4xl md:text-5xl font-bold">Ready to showcase your creativity?</h2>
                     <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-                        Join thousands of professional photographers who use Lumina to manage their portfolios.
+                        Join thousands of professional photographers who use SnapGallery to manage their portfolios.
                     </p>
                     <Link to="/register" className="inline-block px-8 py-4 bg-background text-foreground font-bold rounded-full hover:bg-background/90 transition-all transform hover:scale-105">
                         Get Started for Free
